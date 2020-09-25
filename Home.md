@@ -1,1 +1,1 @@
-Welcome to the CMP_model wiki!
+The CMP_model repository contains the outcome of my MPhys project.
