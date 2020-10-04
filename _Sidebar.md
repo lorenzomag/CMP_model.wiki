@@ -1,5 +1,5 @@
 # Table of Contents
-===
+-----
 
 - [Introduction](#Introduction)
 - Setup
