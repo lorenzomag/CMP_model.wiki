@@ -1,1 +1,4 @@
-The CMP_model repository contains the outcome of my MPhys project.
+Table of Contents
+=================
+
+   * [Table of Content](#table-of-content)
