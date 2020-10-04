@@ -1,6 +1,7 @@
-# Table of Content
+# Table of Contents
+===
 
-- Introduction
+- [Introduction](#Introduction)
 - Setup
 - Generation
 - Simulation
