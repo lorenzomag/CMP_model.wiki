@@ -1,8 +1,6 @@
 # Table of Contents
------
-
 - [Introduction](#Introduction)
-- Setup
+- [Setup](#Setup)
 - Generation
 - Simulation
 - Reconstruction
