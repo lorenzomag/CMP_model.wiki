@@ -1,4 +1,5 @@
-The CMP_model repository contains the outcome of my MPhys project.
+The CMP_model repository contains the outcome of my [MPhys project](https://www.overleaf.com/read/wtzmvtknmjfp
+).
 
 A brief usage guide is provided for each step of the simulation process.
 
